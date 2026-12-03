@@ -9,6 +9,7 @@ Ray 实操后沉淀下来的操作 prompt。
 | Prompt | 做什么 | 实测日期 |
 |---|---|---|
 | [领取 Google AI 订阅每月的 Google Cloud 赠金](prompts/claim-google-ai-monthly-gcp-credit.md) | 把 Google AI Pro / Ultra 订阅每月送的 GCP 与生成式 AI 赠金（$10 到 $100）领进结算账号，并核对到账 | 2026-12-02 |
+| [用 GCP 赠金开一台台湾机房 VPS（asia-east1）并设预算提醒](prompts/create-gcp-taiwan-vps-with-credit.md) | 用已领到的 GCP 赠金开一台台湾 2核4G Linux 服务器（e2-medium），并设每月预算提醒（取消「其他节省」） | 2026-12-03 |
 
 ## 怎么用
 
